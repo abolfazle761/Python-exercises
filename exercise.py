@@ -1,6 +1,6 @@
 #     exercise method split()
 #exercice 01
-sentence = input().split()
+"""sentence = input().split()
 print(sentence)
 
 #exercice 02
@@ -54,7 +54,29 @@ print(space)
 #exercise 05
 text = input().split(",")
 merge = " | ".join(text)
-print(merge)
+print(merge)"""
 
 #_____________________🙌🏻🙌🏻🙌🏻________________________
 
+# exercise method replace()
+# exercise 01
+text = input()
+print(text.replace("java","python"))
+
+# exercise 02
+phone = input()
+print(phone.replace("-",""))
+
+#exercise 03
+words = input()
+print(words.replace("apple","orange",2))
+
+#exercise 04
+word = input()
+print(word.replace("-"," "))
+
+#exercise 05
+sentence = input().split(",")
+sentence[1] = sentence[1].replace("java","python")
+result = " | ".join(sentence)
+print(result)

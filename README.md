@@ -1,0 +1,1 @@
+Python exercises and its methods along with five examples about the same method and at the end of each of the 5 methods, combined questions about the same 5 methods.

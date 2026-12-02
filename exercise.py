@@ -79,7 +79,7 @@ print(word.replace("-"," "))
 sentence = input().split(",")
 sentence[1] = sentence[1].replace("java","python")
 result = " | ".join(sentence)
-print(result)"""
+print(result)
 
 #_____________________🙌🏻🙌🏻🙌🏻________________________
 
@@ -107,4 +107,34 @@ print(output)
 input_text = input()
 result = input_text.strip().strip("#")
 final = result.replace("-"," ")
-print(final)
+print(final)"""
+
+#_____________________🙌🏻🙌🏻🙌🏻________________________
+
+# exercise method 05 find()
+# exercise 01
+text = input()
+print(text.find("Python"))
+
+# exercise 02
+text = input()
+if text.find("Java") != -1:
+    print("found")
+else:
+    print("not found")
+
+#exercise 03
+text = input()
+print(text.find("apple",1))
+
+#exercise 04
+text = input()
+print(text.rfind("Python"))
+
+#exercise 05
+input_text = input()
+result = input_text.find("@")
+if result != -1:
+    print(result)
+else:
+    print("invalid email")

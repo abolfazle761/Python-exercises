@@ -1,4 +1,4 @@
-#     exercise method split()
+#     exercise method 01 split()
 #exercice 01
 """sentence = input().split()
 print(sentence)
@@ -29,7 +29,7 @@ print(f"Name: {name} \nFamily: {family} \nAge: {age} \nadditional informatino: {
 
 #_____________________🙌🏻🙌🏻🙌🏻________________________
 
-# exercise method .join()
+# exercise method 02 .join()
 # exercise 01
 words = ["I", "love", "Python"]
 result = " ".join(words)
@@ -54,11 +54,11 @@ print(space)
 #exercise 05
 text = input().split(",")
 merge = " | ".join(text)
-print(merge)"""
+print(merge)
 
 #_____________________🙌🏻🙌🏻🙌🏻________________________
 
-# exercise method replace()
+# exercise method 03 replace()
 # exercise 01
 text = input()
 print(text.replace("java","python"))
@@ -79,4 +79,32 @@ print(word.replace("-"," "))
 sentence = input().split(",")
 sentence[1] = sentence[1].replace("java","python")
 result = " | ".join(sentence)
-print(result)
+print(result)"""
+
+#_____________________🙌🏻🙌🏻🙌🏻________________________
+
+# exercise method 04 strip()
+# exercise 01
+text = input()
+print(text.strip())
+
+# exercise 02
+text = input()
+print(text.lstrip())
+
+#exercise 03
+text = input()
+print(text.strip("*"))
+
+#exercise 04
+word = input()
+result = word.strip()
+list1 = result.split("-")
+output = " ".join(list1)
+print(output) 
+
+#exercise 05
+input_text = input()
+result = input_text.strip().strip("#")
+final = result.replace("-"," ")
+print(final)

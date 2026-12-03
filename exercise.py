@@ -107,7 +107,7 @@ print(output)
 input_text = input()
 result = input_text.strip().strip("#")
 final = result.replace("-"," ")
-print(final)"""
+print(final)
 
 #_____________________🙌🏻🙌🏻🙌🏻________________________
 
@@ -137,4 +137,84 @@ result = input_text.find("@")
 if result != -1:
     print(result)
 else:
-    print("invalid email")
+    print("invalid email")"""
+
+#____________________🎌🗼🎌____________________
+
+# 😍10 practice examples about methods learned
+
+# exercise 01
+text0 = input()
+result0 = text0.strip()
+sorting = result0.split()
+final0 = " ".join(sorting)
+print(final0)
+
+# exercise 02
+text1 = input()
+print(text1.replace("bad","good"))
+
+# exercise 03
+text2 = input()
+result1 = text2.find("Python")
+if result1 != -1:
+    print(result1)
+else:
+    print("Not Found")
+
+# exercise 04
+text3 = input()
+total = text3.strip("-").strip().split("-")
+result2 = " ".join(total)
+print(result2)
+
+# exercise 05
+text4 = input()
+result = text4.find("cat")
+counter = 0
+while result != -1:
+    counter +=1
+    result = text4.find("cat", result + 3)
+print(counter)
+print(text4.replace("cat","dog"))
+
+# exercise 06
+text5 = input()
+position = text5.rfind(".")
+
+if position != -1:
+    print(text5[position + 1:])
+else:
+    print("Not Extension")
+
+# exercise 07
+input_email = input()
+result4 = input_email.find("@")
+username = input_email[:result4]
+domain = input_email[result4:]
+print("*" * len(username) + domain)
+
+# exercise 08
+text6 = input()
+result5 = text6.strip("-").strip().split("-")
+answer = " ".join(result5).replace("java","python")
+print(answer)
+
+# exercise 09
+text7 = input()
+result6 = text7.find("Python")
+answer = text7.find("Python" , result6 + 6)
+if answer != -1:
+    print(answer)
+else:
+    print("Not Found")
+
+# exercise 10
+text8 = input()
+result8 = text8.strip("-").strip().replace("java","python").split("-")
+text8 = result8[2]
+answer2 = text8.find("@")
+answer3 = " | ".join(result8)
+print(answer2)
+print(answer3)
+

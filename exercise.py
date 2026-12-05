@@ -11,7 +11,7 @@ print(a)
 
 #exercise 03
 Data = input().split(",")
-Name, Family, Age, City = Data 
+Name, Family, Age, City = Data
 print(f"Name: {Name} \nFamily: {Family} \nAge: {Age} \nCity: {City}")
 
 #exercise 04
@@ -101,7 +101,7 @@ word = input()
 result = word.strip()
 list1 = result.split("-")
 output = " ".join(list1)
-print(output) 
+print(output)
 
 #exercise 05
 input_text = input()
@@ -137,7 +137,7 @@ result = input_text.find("@")
 if result != -1:
     print(result)
 else:
-    print("invalid email")"""
+    print("invalid email")
 
 #____________________🎌🗼🎌____________________
 
@@ -216,5 +216,78 @@ text8 = result8[2]
 answer2 = text8.find("@")
 answer3 = " | ".join(result8)
 print(answer2)
-print(answer3)
+print(answer3)"""
 
+#_____________________🙌🏻🙌🏻🙌🏻________________________
+
+# exercise method 06 count()
+# exercise 01
+text1 = input()
+print(text1.count("a"))
+
+# exercise 02
+text2 = input()
+word1 = input()
+print(text2.count(word1))
+
+# exercise 03
+text3 = input()
+print(text3.count("a"))
+print(text3.count("e"))
+
+# exercise 04
+sentence4 = input()
+print(sentence4.count("bad"))
+print(sentence4.replace("bad","good"))
+
+# exercise 05
+text5 = input()
+result = text5.count("Python")
+if result != 0:
+    print(result)
+else:
+    print("Not Found")
+
+#_____________________🙌🏻🙌🏻🙌🏻________________________
+
+# exercise method 07 startswith() , endswith()
+# exercise 01
+file_name = input()
+if file_name.startswith("project") and file_name.endswith(".py"):
+    print("Valid Python File")
+else:
+    print("invalid file")
+
+# exercise 02
+address = input().strip()
+if address.startswith("https://") and address.endswith(".com"):
+    print("Valid URL")
+else:
+    print("Invalid URL")
+
+# exercise 03
+text3 = input().strip()
+
+if not text3.startswith("Python")  :
+    text3 = "Python " + text3
+
+text3 = text3.replace("Java","Python")
+print(text3.count("Python"))
+print(text3)
+
+# exercise 04
+user_email = input().strip("-")
+result = user_email.split("-")
+if result[0].startswith("admin") and result[1].endswith(".com"):
+    print("Valid Admin")
+else:
+    print("Invalid Admin")
+
+# exercise 05
+text5 = input().strip()
+if not text5.startswith("Python"):
+    text5 = "Python " + text5
+result5 = text5.replace("bad","good")
+print(result5.count("good"))
+print(text5.startswith("Python"))
+print(result5)

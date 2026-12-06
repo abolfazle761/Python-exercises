@@ -216,7 +216,7 @@ text8 = result8[2]
 answer2 = text8.find("@")
 answer3 = " | ".join(result8)
 print(answer2)
-print(answer3)"""
+print(answer3)
 
 #_____________________🙌🏻🙌🏻🙌🏻________________________
 
@@ -290,4 +290,65 @@ if not text5.startswith("Python"):
 result5 = text5.replace("bad","good")
 print(result5.count("good"))
 print(text5.startswith("Python"))
-print(result5)
+print(result5)"""
+
+#_____________________🙌🏻🙌🏻🙌🏻________________________
+
+# exercise method 08 isalpha()
+# exercise 01
+text1 = input()
+if text1.isalpha():
+    print("Only Letters")
+else:
+    print("Not Only Letters")
+
+# exercise 02
+text2 = input()
+sentence2 = text2.split()
+count2 = 0
+for result2 in sentence2:
+    if result2.isalpha():
+        count2 += 1
+
+print(count2)
+
+# exercise 03
+while True:
+    text3 = input()
+    if text3.isalpha() != True:
+        print("Invalid")
+    else:
+        print("Accepted")
+        break
+
+# exercise 04
+text4 = input()
+count4 = 0
+for char4 in text4:
+    if char4.isalpha() == True:
+        count4 += 1
+print(count4)
+
+# exercise 05
+text5 = input()
+count5 = 0
+valid = True
+
+if len(text5) < 5:
+    valid = False
+
+for char5 in text5:
+    if char5.isalpha():
+        count5 += 1
+    elif char5.isdigit():
+        continue
+    else:
+        valid = False
+
+if count5 < 1:
+    valid = False
+
+if valid:
+    print("Valid Username")
+else:
+    print("Invalid Username")

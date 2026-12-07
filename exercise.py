@@ -290,7 +290,7 @@ if not text5.startswith("Python"):
 result5 = text5.replace("bad","good")
 print(result5.count("good"))
 print(text5.startswith("Python"))
-print(result5)"""
+print(result5)
 
 #_____________________🙌🏻🙌🏻🙌🏻________________________
 
@@ -351,4 +351,93 @@ if count5 < 1:
 if valid:
     print("Valid Username")
 else:
-    print("Invalid Username")
+    print("Invalid Username")"""
+
+#_____________________🙌🏻🙌🏻🙌🏻________________________
+
+# exercise method 09 isdigit()
+# exercise 01
+text1 = input()
+if  text1.isdigit():
+    print("Only Numbers")
+else:
+    print("Not Only Numbers")
+
+# exercise 02
+text2 = input().split()
+count2 = 0
+for char2 in text2:
+    if  char2.isdigit():
+        count2 += 1
+print(count2)
+
+# exercise 03
+while True:
+    text3 = input()
+    if text3.isdigit():
+        print("Accepted")
+        break
+    else:
+        print("Invalid")
+
+# exercise 04
+text4 = input()
+count4 = 0
+for char4 in text4:
+    if char4.isdigit() == True:
+        count4 += 1
+print(count4)
+
+# exercise 05
+password5 = input()
+valid = True
+if len(password5) < 6:
+    valid = False
+for char5 in password5:
+    if not char5.isdigit():
+        valid = False
+if valid:
+    print("Valid Password")
+else:
+    print("Invalid Password")
+
+#_____________________🙌🏻🙌🏻🙌🏻________________________
+
+# exercise method 010 isalnum()
+# exercise 01
+text1 = input()
+if text1.isalnum():
+    print("Valid")
+else:
+    print("Invalid")
+
+# exercise 02
+text2 = input().split()
+count2 = 0
+for char2 in text2:
+    if char2.isalnum():
+        count2 += 1
+print(count2)
+
+# exercise 03
+text3 = input().strip()
+if text3.isalnum():
+    print(text3)
+else:
+    print("Invalid Code")
+
+# exercise 04
+text4 = input()
+if len(text4) >= 8 and text4.isalnum():
+    print("Accepted")
+else:
+    print("Rejected")
+
+# exercise 05
+text5 = input().split()
+count5 = 0
+for words in text5:
+    if len(words) >= 5 and words.isalnum():
+        count5 += 1
+print(count5)
+

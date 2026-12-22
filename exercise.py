@@ -539,3 +539,49 @@ print("Numbers :", Numbers)
 print("Errors :", Errors)
 print(Warning)"""
 
+#_____________________🙌🏻🙌🏻🙌🏻________________________
+
+# exercise method 011 islower()
+# exercise 01
+message = input()
+if message.islower():
+    print("Lowercase Message")
+else:
+    print("Mixed or Upercase Message")
+
+# exercise 02
+words = input()
+split_words = words.split()
+count_lower_case = 0
+for char in split_words:
+    if char.islower():
+        count_lower_case += 1
+print(count_lower_case)
+
+# exercise 03
+file_name = input()
+dot = file_name.rfind(".")
+name = file_name[0:dot] # برش اسلیکینگ
+if name.islower():
+    print("Valid Filename")
+else:
+    print("Invalid Filename")
+
+# exercise 04
+user_name_game = input()
+if len(user_name_game) >= 5 and user_name_game.isalnum() and user_name_game.islower():
+    print("Username Accepted")
+else:
+    print("Username Rejected")
+
+# exercise 05
+report_logging_system = input()
+split_report = report_logging_system.split()
+total_message = 0
+lower_case_message = 0
+for char in split_report:
+    total_message += 1
+    if char.islower():
+        lower_case_message += 1
+print("Total Messages: ", total_message)
+print("Lowercase Message: ", lower_case_message)

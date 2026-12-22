@@ -1,4 +1,4 @@
-#     exercise method 01 split()
+# exercise method 01 split()
 #exercice 01
 """sentence = input().split()
 print(sentence)
@@ -351,7 +351,7 @@ if count5 < 1:
 if valid:
     print("Valid Username")
 else:
-    print("Invalid Username")"""
+    print("Invalid Username")
 
 #_____________________🙌🏻🙌🏻🙌🏻________________________
 
@@ -440,4 +440,102 @@ for words in text5:
     if len(words) >= 5 and words.isalnum():
         count5 += 1
 print(count5)
+
+#____________________🎌🗼🎌____________________
+
+# 😍10 practice examples about methods learned
+# exercise 01
+text1 = input()
+print(text1.count("#"))
+
+# exercise 02
+text2 = input().strip()
+text2 = text2.split()
+print(" ".join(text2))
+
+# exercise 03
+text3 = input()
+if text3.endswith(".png") or text3.endswith(".jpg") or text3.endswith(".gif"):
+    print("Image File")
+else:
+    print("Not Image")
+
+# exercise 04
+text4 = input()
+position4 = text4.rfind("\\")
+a = text4[position4 + 1:]
+print(a)
+
+# exercise 05
+text5 = input()
+count5 = 0
+text5 = text5.split()
+for char in text5:
+    if char.isdigit() and len(char) >= 3:
+        count5 += 1
+print(count5)
+
+# exercise 06
+text6 = input()
+text6 = text6.split()
+count6 = 0
+seen = []
+for char6 in text6:
+    if text6.count(char6) > 1 and char6 not in seen:
+        count6 += 1
+        seen.append(char6)
+print(count6)
+
+# exercise 07
+email7 = input()
+finder7 = email7.find("@")
+findern = email7.rfind(".")
+if email7.startswith("@") or email7.endswith(".") or finder7 == -1 or findern == -1 or finder7 > findern or email7.count("@") != 1:
+    print("Invalid email")
+else:
+    print("Valid email")
+
+# exercise 08
+word = input()
+words = 0
+letters = 0
+number = 0
+spilt8 = word.split()
+for char in spilt8:
+    words +=1
+    if char.isalpha():
+        letters +=1
+    if char.isdigit():
+        number +=1
+
+print("words :", words)
+print("letters :",letters)
+print("number :", number)
+
+# exercise 09
+code_product = input()
+split_product = code_product.split()
+product_good = 0
+for char9 in split_product:
+    if char9.isalnum() and char9.startswith("PR") and len(char9) >= 6 :
+        product_good +=1
+print(product_good)
+
+# exercise 10
+message = input()
+spilt_message = message.split()
+Words = 0
+Numbers = 0
+Errors = message.count("ERROR")
+Warning = "Normal Message"
+for char10 in spilt_message:
+    Words +=1
+    if char10.isdigit():
+        Numbers +=1
+if message.startswith("ALERT"):
+    Warning = "Warning Message"
+print("Words :", Words)
+print("Numbers :", Numbers)
+print("Errors :", Errors)
+print(Warning)"""
 

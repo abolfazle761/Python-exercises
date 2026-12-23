@@ -1,3 +1,5 @@
+#_____________________🙌🏻🙌🏻🙌🏻________________________
+
 # exercise method 01 split()
 #exercice 01
 """sentence = input().split()
@@ -584,7 +586,7 @@ for char in split_report:
     if char.islower():
         lower_case_message += 1
 print("Total Messages: ", total_message)
-print("Lowercase Message: ", lower_case_message)"""
+print("Lowercase Message: ", lower_case_message)
 
 #_____________________🙌🏻🙌🏻🙌🏻________________________
 
@@ -634,4 +636,47 @@ for report in split_report:
         lowercase_words += 1
 print("Total Words:", total_words)
 print("Uppercase Words:", uppercase_words)
-print("Lowercase Words:", lowercase_words)
+print("Lowercase Words:", lowercase_words)"""
+
+#_____________________🙌🏻🙌🏻🙌🏻________________________
+
+# exercise method 013 isspace()
+# exercise 01
+detecting_an_empty_message = input()
+if detecting_an_empty_message.isspace():
+    print("Empty Message")
+else:
+    print("Non-Empty Message")
+
+# exercise 02
+text = input()
+count = 0
+for char in text:
+    if char.isspace():
+        count += 1
+print(count)
+
+# exercise 03
+password = input()
+if password.isspace():
+    print("Invalid Password")
+else:
+    print("Password Received")
+
+# exercise 04
+blank_line_report = input()
+if blank_line_report.isspace():
+    print("Blank Line")
+else:
+    print("Contains Text")
+
+# exercise 05
+numbers_of_times = int(input())
+count = 0
+for string in range(numbers_of_times):
+    text = input()
+
+    if text.isspace():
+        count += 1
+print(count)
+

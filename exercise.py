@@ -636,7 +636,7 @@ for report in split_report:
         lowercase_words += 1
 print("Total Words:", total_words)
 print("Uppercase Words:", uppercase_words)
-print("Lowercase Words:", lowercase_words)"""
+print("Lowercase Words:", lowercase_words)
 
 #_____________________🙌🏻🙌🏻🙌🏻________________________
 
@@ -678,5 +678,54 @@ for string in range(numbers_of_times):
 
     if text.isspace():
         count += 1
+print(count)"""
+
+#_____________________🙌🏻🙌🏻🙌🏻________________________
+
+# exercise method 014 istitle()
+# exercise 01
+name_book = input()
+if name_book.istitle():
+    print("Valid Book Title")
+else:
+    print("Invalid Book Title")
+
+# exercise 02
+title_count = input()
+split_title = title_count.split("|")
+count = 0
+for title in split_title:
+    if title.istitle():
+        count += 1
 print(count)
 
+# exercise 03
+file_report = input()
+dot = file_report.find(".")
+skiling = file_report[0:dot]
+if skiling.istitle():
+    print("Valid File Name")
+else:
+    print("Invalid File Name")
+
+# exercise 04
+username = input()
+if len(username) >= 5 and username.isalnum() and username.istitle():
+    print("Username Accepted")
+else:
+    print("Username Rejected")
+
+# exercise 05
+publication_system = int(input())
+valid_titles = 0
+invalid_titles = 0
+for title in range(publication_system):
+    titles = input()
+
+    if titles.istitle():
+        valid_titles += 1
+    else:
+        invalid_titles += 1
+print("Total Titles:", publication_system)
+print("Valid Titles:", valid_titles)
+print("Invalid Titles:", invalid_titles)

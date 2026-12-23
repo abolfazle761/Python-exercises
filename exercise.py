@@ -678,7 +678,7 @@ for string in range(numbers_of_times):
 
     if text.isspace():
         count += 1
-print(count)"""
+print(count)
 
 #_____________________🙌🏻🙌🏻🙌🏻________________________
 
@@ -728,4 +728,53 @@ for title in range(publication_system):
         invalid_titles += 1
 print("Total Titles:", publication_system)
 print("Valid Titles:", valid_titles)
-print("Invalid Titles:", invalid_titles)
+print("Invalid Titles:", invalid_titles)"""
+
+#_____________________🙌🏻🙌🏻🙌🏻________________________
+
+# exercise method 015 isnumeric()
+# exercise 01
+number_code = input()
+if number_code.isnumeric():
+    print("Valid Numeric Code")
+else:
+    print("Invalid Numeric Code")
+
+# exercise 02
+counting_numbers = input()
+split_numbers = counting_numbers.split()
+count = 0
+for char in split_numbers:
+    if char.isnumeric():
+        count +=1
+print(count)
+
+# exercise 03
+case_number = input()
+if len(case_number) == 8 and case_number.isnumeric():
+    print("Valid Case Number")
+else:
+    print("Invalid Case Number")
+
+# exercise 04
+warehouse_codes = input()
+split_codes = warehouse_codes.split("-")
+count = 0
+for code in split_codes:
+    if len(code) >= 3 and code.isnumeric():
+        count += 1
+print(count)
+
+# exercise 05
+order_registration_system = int(input())
+numeric_inputs = 0
+non_numeric_inputs = 0
+for i in range(order_registration_system):
+    order = input()
+    if order.isnumeric():
+        numeric_inputs += 1
+    else:
+        non_numeric_inputs += 1
+print("Title Inputs:", order_registration_system)
+print("Numeric Inputs:",numeric_inputs)
+print("Non-Numeric Inputs:", non_numeric_inputs)

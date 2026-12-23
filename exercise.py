@@ -537,7 +537,7 @@ if message.startswith("ALERT"):
 print("Words :", Words)
 print("Numbers :", Numbers)
 print("Errors :", Errors)
-print(Warning)"""
+print(Warning)
 
 #_____________________🙌🏻🙌🏻🙌🏻________________________
 
@@ -584,4 +584,54 @@ for char in split_report:
     if char.islower():
         lower_case_message += 1
 print("Total Messages: ", total_message)
-print("Lowercase Message: ", lower_case_message)
+print("Lowercase Message: ", lower_case_message)"""
+
+#_____________________🙌🏻🙌🏻🙌🏻________________________
+
+# exercise method 012 isupper()
+# exercise 01
+announcement_title = input()
+if announcement_title.isupper():
+    print("Official Announcement")
+else:
+    print("Regular Announcement")
+
+# exercise 02
+a_few_codes = input()
+split_codes = a_few_codes.split()
+count = 0
+for code in split_codes:
+    if code.isupper():
+        count += 1
+print(count)
+
+# exercise 03
+organizational_code = input()
+dash = organizational_code.find("-")
+code_review = organizational_code[0:dash]
+if code_review.isupper():
+    print("Valid Department")
+else:
+    print("Invalid Department")
+# exercise 04
+store_discount_code = input()
+if len(store_discount_code) >= 6 and store_discount_code.isalnum() and store_discount_code.isupper():
+    print("Discount Accepted")
+else:
+    print("Discount Rejected")
+
+# exercise 05
+servers_report = input()
+split_report = servers_report.split()
+total_words = 0
+uppercase_words = 0
+lowercase_words = 0
+for report in split_report:
+    total_words += 1
+    if report.isupper():
+        uppercase_words += 1
+    if report.islower():
+        lowercase_words += 1
+print("Total Words:", total_words)
+print("Uppercase Words:", uppercase_words)
+print("Lowercase Words:", lowercase_words)
